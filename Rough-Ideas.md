@@ -45,7 +45,7 @@ Set up a Node + Express + Postgres server
 
 ## Possible endpoints are:
 
-#### get skills:
+#### GET: .../skills
 > this endpoint returns an array of skills  
 > this endpoint supports searching, sorting, filtering, pagination  
 > possible response: 
