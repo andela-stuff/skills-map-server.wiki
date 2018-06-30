@@ -2,6 +2,8 @@ This is a temporary page containing rough ideas.
 
 Set up a Node + Express + Postgres server
 
+-----
+
 The possible objects/models we need are:
 
 0.  All models should have:
@@ -20,6 +22,8 @@ The possible objects/models we need are:
 5. `TeamProject`:
 
 6. `SelfLearning`:
+
+-----
 
 The possible associations are:
 
@@ -42,3 +46,8 @@ The possible associations are:
 5. `Skill`-`SelfLearning`:
 * A `Skill` belongs to a `SelfLearning`
 * A `SelfLearning` has many `Skill`s
+
+-----
+
+Possible endpoints are:
+* get skills:
