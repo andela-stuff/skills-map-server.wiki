@@ -15,8 +15,30 @@ The possible objects/models we need are:
 
 3. `LmsOutput`:
 
+4. `SkillSession`:
+
+5. `TeamProject`:
+
+6. `SelfLearning`:
+
 The possible associations are:
 
 1. `Skill`-`DevAttribute`:
 * A `Skill` belongs to a `DevAttribute`
 * A `DevAttribute` has many `Skill`s
+
+2. `Skill`-`LmsOutput`:
+* A `Skill` belongs to a `LmsOutput`
+* A `LmsOutput` has many `Skill`s
+
+3. `Skill`-`SkillSession`:
+* A `Skill` belongs to a `SkillSession`
+* A `SkillSession` has many `Skill`s
+
+4. `Skill`-`TeamProject`:
+* A `Skill` belongs to a `TeamProject`
+* A `TeamProject` has many `Skill`s
+
+5. `Skill`-`SelfLearning`:
+* A `Skill` belongs to a `SelfLearning`
+* A `SelfLearning` has many `Skill`s
