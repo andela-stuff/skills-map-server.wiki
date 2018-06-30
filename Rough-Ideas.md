@@ -54,9 +54,9 @@ Possible endpoints are:
 > this endpoint returns an array of skills  
 > this endpoint supports searching, sorting, filtering, pagination  
 > possible response: 
-```json
+```
 {
-  'data': {
+  data: {
     skills: [
       { id: '...', name: 'attention to details', levels: ['d0a', 'd0b', 'd1', 'd2', 'd3', 'd4'] }
     ]
