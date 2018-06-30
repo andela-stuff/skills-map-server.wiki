@@ -47,9 +47,8 @@ The possible associations are:
 * A `Skill` belongs to a `SelfLearning`
 * A `SelfLearning` has many `Skill`s
 
------
+## Possible endpoints are:
 
-Possible endpoints are:
 #### get skills:
 > this endpoint returns an array of skills  
 > this endpoint supports searching, sorting, filtering, pagination  
