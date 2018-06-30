@@ -51,5 +51,6 @@ The possible associations are:
 
 Possible endpoints are:
 * get skills:
-     * this endpoint returns an array of skills
-     * this endpoint supports searching, sorting, filtering, pagination
+>> this endpoint returns an array of skills
+>> this endpoint supports searching, sorting, filtering, pagination
+>> possible response:
