@@ -62,3 +62,12 @@ Set up a Node + Express + Postgres server
   }
 }
 ```
+
+## Scenarios:
+
+This is a topic for discussion in the future. Nevertheless, you can think about how to implement it.
+
+It should be possible to create scenarios. For instance, one should be able to say 
+```
+If I remove skill `attention to detail` from LMS output 1.1, how does it affect the system?
+```
