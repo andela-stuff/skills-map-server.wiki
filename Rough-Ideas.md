@@ -9,7 +9,7 @@ Set up a Node + Express + Postgres server
 * `name`: string, required, unique
 
 1. `Skill`:
-* `levels`: an array of strings, can contain one or more of the following values: `d0a`, `d0b`, `d1`, `d2`, `d3`, `d4` //feel free to include higher levels if applicable
+* `level`: enum, possible values: `d0a`, `d0b`, `d1`, `d2`, `d3`, `d4` //feel free to include higher levels if applicable
 
 2. `DevAttribute`:
 
@@ -56,7 +56,7 @@ Set up a Node + Express + Postgres server
       {
         id: '...',
         name: 'attention to details',
-        levels: ['d0a', 'd0b', 'd1', 'd2', 'd3', 'd4']
+        level: 'd0a'
       }
     ]
   }
