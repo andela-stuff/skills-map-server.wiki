@@ -14,6 +14,7 @@ Set up a Node + Express + Postgres server
 2. `DevAttribute`:
 
 3. `LmsOutput`:
+* `level`: enum, possible values: `d0a`, `d0b`, `d1`, `d2`, `d3`, `d4` //feel free to include higher levels if applicable
 
 4. `SkillSession`:
 
