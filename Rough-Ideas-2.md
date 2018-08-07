@@ -9,9 +9,10 @@ Given a skill:
 
 Given a Dev Attribute:
 * Tell what skills it contains
-* Tell how many (both absolute number and percentage) LMS outputs touch the skill
-* Find LMS Outputs that touch the skill
-* Do the above 2 steps for Skill Sessions, Team Projects, …
+* Tell how many (both absolute number and percentage) LMS outputs touch the dev attribute
+* Find LMS Outputs that touch the dev attribute (this doesn't have to show immediately...)
+* Tell how many (both absolute number and percentage) skill sessions touch the dev attribute
+* List out skill sessions that touch the dev attribute (this doesn't have to show immediately...)
 
 Given an LMS Output:
 * Tell what skills it touches
