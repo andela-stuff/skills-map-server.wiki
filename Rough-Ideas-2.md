@@ -10,14 +10,15 @@ Given a skill:
 Given a Dev Attribute:
 * Tell what skills it contains
 * Tell how many (both absolute number and percentage) LMS outputs touch the dev attribute
-* Find LMS Outputs that touch the dev attribute (this doesn't have to show immediately...)
+* List out LMS Outputs that touch the dev attribute (this doesn't have to show immediately...)
 * Tell how many (both absolute number and percentage) skill sessions touch the dev attribute
 * List out skill sessions that touch the dev attribute (this doesn't have to show immediately...)
 
 Given an LMS Output:
 * Tell what skills it touches
-* Tell what dev attributes it touches
-    * For each dev attribute show the relevant skills and its percentage coverage by that LMS output
+* Tell what dev attributes it touches. For each dev attribute:
+    * Show the relevant skills in it that are touched by the LMS Output
+    * Show its percentage coverage by that LMS output. That is: `(number of skills in that dev attribute touched by the LMS Output / total number of skills touched by the LMS Output) * 100`
 * Link to LMS<>Skills data sheet
 * Link to LMS<>Dev Attributes data sheet
 
